@@ -1,0 +1,6 @@
+{
+  "name": "PostPulse — Penjadwalan Konten Optimal",
+  "description": "Aplikasi web penjadwalan konten media sosial berbasis analisis rata-rata engagement per jam dan deteksi bentrok jadwal otomatis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
